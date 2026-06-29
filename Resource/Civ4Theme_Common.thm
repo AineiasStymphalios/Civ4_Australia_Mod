@@ -21,7 +21,7 @@ For information regarding GFC Commercial License Agreements go to:
 
 /*	advc.002b: Copied from BtS/Resource/Themes/Civ4. Changed the tga
 	paths based on ancestral's tutorial in order to avoid copies of all
-	the UI graphics. Prefixed each path with "../../../../Resource/".
+	the UI graphics. Paths now resolve through the Resource root.
 	This file is special insofar as it loads all the generic icons
 	(subfolder "Icons").
 	The font-size changes are in here too; see next comment. */
@@ -477,61 +477,61 @@ with GFC_Control
 												
 		with .Icon						
 		{									
-			.File_Unknown_Small					=	GBitmap("../../../../Resource/Icons/Civ4/file_16x16.tga");
-			.File_Unknown_Medium				=	GBitmap("../../../../Resource/Icons/Civ4/file_32x32.tga");
-			.File_Text_Small					=	GBitmap("../../../../Resource/Icons/System/file text_16x16.tga");
-			.File_Text_Medium					=	GBitmap("../../../../Resource/Icons/System/file text_32x32.tga");
-			.File_Image_Small					=	GBitmap("../../../../Resource/Icons/System/file paint_16x16.tga");
-			.File_Image_Medium					=	GBitmap("../../../../Resource/Icons/System/file paint_32x32.tga");
+			.File_Unknown_Small					=	GBitmap("Icons/Civ4/file_16x16.tga");
+			.File_Unknown_Medium				=	GBitmap("Icons/Civ4/file_32x32.tga");
+			.File_Text_Small					=	GBitmap("Icons/System/file text_16x16.tga");
+			.File_Text_Medium					=	GBitmap("Icons/System/file text_32x32.tga");
+			.File_Image_Small					=	GBitmap("Icons/System/file paint_16x16.tga");
+			.File_Image_Medium					=	GBitmap("Icons/System/file paint_32x32.tga");
 		
-			.Folder_Open_Small					=	GBitmap("../../../../Resource/Icons/System/folder open_16x16.tga");	
-			.Folder_Open_Medium					=	GBitmap("../../../../Resource/Icons/System/folder open_32x32.tga");	
-			.Folder_Close_Small					=	GBitmap("../../../../Resource/Icons/System/folder close_16x16.tga");	
-			.Folder_Close_Medium				=	GBitmap("../../../../Resource/Icons/System/folder close_32x32.tga");
-			.Folder_FilledOpen_Small			=	GBitmap("../../../../Resource/Icons/System/folder file_16x16.tga");	
-			.Folder_FilledOpen_Medium			=	GBitmap("../../../../Resource/Icons/System/folder file_32x32.tga");	
+			.Folder_Open_Small					=	GBitmap("Icons/System/folder open_16x16.tga");	
+			.Folder_Open_Medium					=	GBitmap("Icons/System/folder open_32x32.tga");	
+			.Folder_Close_Small					=	GBitmap("Icons/System/folder close_16x16.tga");	
+			.Folder_Close_Medium				=	GBitmap("Icons/System/folder close_32x32.tga");
+			.Folder_FilledOpen_Small			=	GBitmap("Icons/System/folder file_16x16.tga");	
+			.Folder_FilledOpen_Medium			=	GBitmap("Icons/System/folder file_32x32.tga");	
 			.Folder_FilledClose_Small			=	.Folder_Close_Small;
 			.Folder_FilledClose_Medium			=	.Folder_Close_Medium;
 
-			.Drive_Fixed_Small					=	GBitmap("../../../../Resource/Icons/System/drive disk_16x16.tga");
-			.Drive_Fixed_Medium					=	GBitmap("../../../../Resource/Icons/System/drive disk_32x32.tga");
-			.Drive_Removable_Small				=	GBitmap("../../../../Resource/Icons/System/drive remove_16x16.tga");
-			.Drive_Removable_Medium				=	GBitmap("../../../../Resource/Icons/System/drive remove_32x32.tga");
-			.Drive_Optical_Small				=	GBitmap("../../../../Resource/Icons/System/drive cd_16x16.tga");
-			.Drive_Optical_Medium				=	GBitmap("../../../../Resource/Icons/System/drive cd_32x32.tga");
-			.Drive_Network_Small				=	GBitmap("../../../../Resource/Icons/System/networks_16x16.tga");
-			.Drive_Network_Medium				=	GBitmap("../../../../Resource/Icons/System/networks_32x32.tga");
+			.Drive_Fixed_Small					=	GBitmap("Icons/System/drive disk_16x16.tga");
+			.Drive_Fixed_Medium					=	GBitmap("Icons/System/drive disk_32x32.tga");
+			.Drive_Removable_Small				=	GBitmap("Icons/System/drive remove_16x16.tga");
+			.Drive_Removable_Medium				=	GBitmap("Icons/System/drive remove_32x32.tga");
+			.Drive_Optical_Small				=	GBitmap("Icons/System/drive cd_16x16.tga");
+			.Drive_Optical_Medium				=	GBitmap("Icons/System/drive cd_32x32.tga");
+			.Drive_Network_Small				=	GBitmap("Icons/System/networks_16x16.tga");
+			.Drive_Network_Medium				=	GBitmap("Icons/System/networks_32x32.tga");
 
-			.Computer_Small						=	GBitmap("../../../../Resource/Icons/System/display_16x16.tga");
-			.Computer_Medium					=	GBitmap("../../../../Resource/Icons/System/display_32x32.tga");
+			.Computer_Small						=	GBitmap("Icons/System/display_16x16.tga");
+			.Computer_Medium					=	GBitmap("Icons/System/display_32x32.tga");
 											
-			.New_Small							=	GBitmap("../../../../Resource/Icons/Application/new_16x16.tga");
-			.New_Medium							=	GBitmap("../../../../Resource/Icons/Application/new_32x32.tga");
-			.Open_Small							=	GBitmap("../../../../Resource/Icons/Application/open_16x16.tga");
-			.Open_Medium						=	GBitmap("../../../../Resource/Icons/Application/open_32x32.tga");
-			.Save_Small							=	GBitmap("../../../../Resource/Icons/Application/save_16x16.tga");
-			.Save_Medium						=	GBitmap("../../../../Resource/Icons/Application/save_32x32.tga");
-			.SaveAll_Small						=	GBitmap("../../../../Resource/Icons/Application/save all_16x16.tga");
-			.SaveAll_Medium						=	GBitmap("../../../../Resource/Icons/Application/save all_32x32.tga");
+			.New_Small							=	GBitmap("Icons/Application/new_16x16.tga");
+			.New_Medium							=	GBitmap("Icons/Application/new_32x32.tga");
+			.Open_Small							=	GBitmap("Icons/Application/open_16x16.tga");
+			.Open_Medium						=	GBitmap("Icons/Application/open_32x32.tga");
+			.Save_Small							=	GBitmap("Icons/Application/save_16x16.tga");
+			.Save_Medium						=	GBitmap("Icons/Application/save_32x32.tga");
+			.SaveAll_Small						=	GBitmap("Icons/Application/save all_16x16.tga");
+			.SaveAll_Medium						=	GBitmap("Icons/Application/save all_32x32.tga");
 													
-			.Undo_Small							=	GBitmap("../../../../Resource/Icons/Application/undo_16x16.tga");
-			.Undo_Medium						=	GBitmap("../../../../Resource/Icons/Application/undo_32x32.tga");
-			.Redo_Small							=	GBitmap("../../../../Resource/Icons/Application/redo_16x16.tga");
-			.Redo_Medium						=	GBitmap("../../../../Resource/Icons/Application/redo_32x32.tga");
+			.Undo_Small							=	GBitmap("Icons/Application/undo_16x16.tga");
+			.Undo_Medium						=	GBitmap("Icons/Application/undo_32x32.tga");
+			.Redo_Small							=	GBitmap("Icons/Application/redo_16x16.tga");
+			.Redo_Medium						=	GBitmap("Icons/Application/redo_32x32.tga");
 													
-			.Cut_Small							=	GBitmap("../../../../Resource/Icons/Application/cut_16x16.tga");
-			.Cut_Medium							=	GBitmap("../../../../Resource/Icons/Application/cut_32x32.tga");
-			.Copy_Small							=	GBitmap("../../../../Resource/Icons/Application/copy_16x16.tga");
-			.Copy_Medium						=	GBitmap("../../../../Resource/Icons/Application/copy_32x32.tga");
-			.Paste_Small						=	GBitmap("../../../../Resource/Icons/Application/paste_16x16.tga");
-			.Paste_Medium						=	GBitmap("../../../../Resource/Icons/Application/paste_32x32.tga");
-			.Delete_Small						=	GBitmap("../../../../Resource/Icons/Application/delete_16x16.tga");
-			.Delete_Medium						=	GBitmap("../../../../Resource/Icons/Application/delete_32x32.tga");
+			.Cut_Small							=	GBitmap("Icons/Application/cut_16x16.tga");
+			.Cut_Medium							=	GBitmap("Icons/Application/cut_32x32.tga");
+			.Copy_Small							=	GBitmap("Icons/Application/copy_16x16.tga");
+			.Copy_Medium						=	GBitmap("Icons/Application/copy_32x32.tga");
+			.Paste_Small						=	GBitmap("Icons/Application/paste_16x16.tga");
+			.Paste_Medium						=	GBitmap("Icons/Application/paste_32x32.tga");
+			.Delete_Small						=	GBitmap("Icons/Application/delete_16x16.tga");
+			.Delete_Medium						=	GBitmap("Icons/Application/delete_32x32.tga");
 
-			.Dialog_Information					=	GBitmap("../../../../Resource/Icons/Dialog/info.tga");
-			.Dialog_Question					=	GBitmap("../../../../Resource/Icons/Dialog/question.tga");
-			.Dialog_Warning						=	GBitmap("../../../../Resource/Icons/Dialog/warning.tga");
-			.Dialog_Error						=	GBitmap("../../../../Resource/Icons/Dialog/error.tga");
+			.Dialog_Information					=	GBitmap("Icons/Dialog/info.tga");
+			.Dialog_Question					=	GBitmap("Icons/Dialog/question.tga");
+			.Dialog_Warning						=	GBitmap("Icons/Dialog/warning.tga");
+			.Dialog_Error						=	GBitmap("Icons/Dialog/error.tga");
 		}	
 								
 	} // end GFC_Control_DefaultControl_Style	

@@ -1082,6 +1082,7 @@ bool UWAI::Team::considerSwitchTarget(TeamTypes eTarget, int iU,
 	{
 		TeamTypes const eAltTarget = itAlt->getID();
 		if (!canSchemeAgainst(eAltTarget, false) ||
+			kAgent.AI_isAvoidWar(eAltTarget, true) ||
 			kAgent.turnsOfForcedPeaceRemaining(eAltTarget) > iTurnsRemaining)
 		{
 			continue;
@@ -1444,6 +1445,13 @@ void UWAI::Team::scheme()
 			kCache.setCanBeHiredAgainst(eTarget, false);
 		if (!canSchemeAgainst(eTarget, false))
 			continue;
+		if (kAgent.AI_isAvoidWar(eTarget, true))
+		{
+			kCache.setCanBeHiredAgainst(eTarget, false);
+			m_pReport->log("No scheming against %s due to 100 percent no-war probability",
+					m_pReport->teamName(eTarget));
+			continue;
+		}
 		m_pReport->log("Scheming against %s", m_pReport->teamName(eTarget));
 		bool bShortWork = kAgent.AI_isPushover(eTarget);
 		if (bShortWork)

@@ -21,7 +21,7 @@ For information regarding GFC Commercial License Agreements go to:
 
 /* advc.002b: Copied from BtS/Resource/Themes/Civ4. Changed the tga
    paths based on ancestral's tutorial in order to avoid copies of all
-   the UI graphics. Prefixed each path with "../../../../Resource/". */
+   the UI graphics. Paths now resolve through the Resource root. */
 
 // *** Main Separator control namespace 
 
@@ -112,7 +112,7 @@ with GFC_Control_Separator
 				{
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
 					DestCombine		= GColorCombine(BlendSource,Disable);
-					Image			= GBitmap("../../../../Resource/Civ4/separator_h.tga", HVGrid, 1, 1, 0, 0);
+					Image			= GBitmap("Civ4/separator_h.tga", HVGrid, 1, 1, 0, 0);
 					Margin			= GRectMargin(48,0,48,0);
 				}
 			}
@@ -127,7 +127,7 @@ with GFC_Control_Separator
 				{
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
 					DestCombine		= GColorCombine(BlendSource,Disable);
-					Image			= GBitmap("../../../../Resource/Civ4/separator_v.tga", HVGrid, 1, 1, 0, 0);
+					Image			= GBitmap("Civ4/separator_v.tga", HVGrid, 1, 1, 0, 0);
 					Margin			= GRectMargin(0,48,0,48);
 				}
 			}

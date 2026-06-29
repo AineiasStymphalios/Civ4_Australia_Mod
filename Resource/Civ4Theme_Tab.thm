@@ -21,7 +21,7 @@ For information regarding GFC Commercial License Agreements go to:
 
 /* advc.002b: Copied from BtS/Resource/Themes/Civ4. Changed the tga
    paths based on ancestral's tutorial in order to avoid copies of all
-   the UI graphics. Prefixed each path with "../../../../Resource/". */
+   the UI graphics. Paths now resolve through the Resource root. */
 
 // ***** Main Tab control namespace 
 
@@ -362,7 +362,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 0, 0);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 0, 0);
 					Margin		= GRectMargin(0,0,0,0);
 				}
 			}
@@ -371,7 +371,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 0, 2);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 0, 2);
 					Margin		= GRectMargin(0,0,0,0);
 				}
 			}
@@ -380,7 +380,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 0, 1);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 0, 1);
 					Margin		= GRectMargin(0,0,0,0);
 					Indent		= GRectMargin(0,0,2,0);
 				}
@@ -390,7 +390,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 0, 3);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 0, 3);
 					Margin		= GRectMargin(0,0,0,0);
 				}
 			}			
@@ -419,7 +419,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 1, 0);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 1, 0);
 					Margin		= GRectMargin(0,0,0,0);
 				}
 			}
@@ -428,7 +428,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 1, 2);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 1, 2);
 					Margin		= GRectMargin(0,0,0,0);
 				}
 			}
@@ -437,7 +437,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 1, 1);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 1, 1);
 					Margin		= GRectMargin(0,0,0,0);
 					Indent		= GRectMargin(2,0,0,0);
 				}
@@ -447,7 +447,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 1, 3);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 1, 3);
 					Margin		= GRectMargin(0,0,0,0);
 				}
 			}			
@@ -477,7 +477,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 3, 0);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 3, 0);
 					Margin		= GRectMargin(0,0,0,0);
 				}
 			}
@@ -486,7 +486,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 3, 2);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 3, 2);
 					Margin		= GRectMargin(0,0,0,0);
 				}
 			}
@@ -495,7 +495,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 3, 1);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 3, 1);
 					Margin		= GRectMargin(0,0,0,0);
 					Indent		= GRectMargin(0,0,0,2);
 				}
@@ -505,7 +505,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 3, 3);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 3, 3);
 					Margin		= GRectMargin(0,0,0,0);
 				}
 			}			
@@ -534,7 +534,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 2, 0);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 2, 0);
 					Margin		= GRectMargin(0,0,0,0);
 				}
 			}
@@ -543,7 +543,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 2, 2);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 2, 2);
 					Margin		= GRectMargin(0,0,0,0);
 				}
 			}
@@ -552,7 +552,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 2, 1);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 2, 1);
 					Margin		= GRectMargin(0,0,0,0);
 					Indent		= GRectMargin(0,2,0,0);
 				}
@@ -562,7 +562,7 @@ with GFC_Control_Button
 				layer {
 					LayerFlags  = GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 					DestCombine	= GColorCombine(BlendSource,Disable);
-					Image		= GBitmap("../../../../Resource/Civ4/tab_arrows.tga", HVGrid, 4, 4, 2, 3);
+					Image		= GBitmap("Civ4/tab_arrows.tga", HVGrid, 4, 4, 2, 3);
 					Margin		= GRectMargin(0,0,0,0);
 				}
 			}			
@@ -604,28 +604,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(6,3,6,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 0, 3);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 0, 3);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 0, 4);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 0, 4);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}	
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 0, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 0, 2);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -640,7 +640,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 0, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 0, 2);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -651,7 +651,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 0, 6);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 0, 6);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -661,28 +661,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(6,2,6,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 0, 0);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 0, 0);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 0, 1);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 0, 1);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}		
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 0, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 0, 2);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -697,7 +697,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 0, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 0, 2);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -708,7 +708,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 0, 5);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 0, 5);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -725,7 +725,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 0, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 0, 0);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,0,0,1);
 					}
@@ -743,7 +743,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 0, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 0, 0);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,0,0,1);
 					}
@@ -767,7 +767,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 0, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 0, 0);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,0,0,1);
 					}
@@ -805,28 +805,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(6,3,6,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 1, 3);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 1, 3);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 1, 4);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 1, 4);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}	
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 1, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 1, 2);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -841,7 +841,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 1, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 1, 2);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -852,7 +852,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 1, 6);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 1, 6);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -862,28 +862,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(6,2,6,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 1, 0);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 1, 0);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 1, 1);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 1, 1);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}		
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 1, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 1, 2);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -898,7 +898,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 1, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 1, 2);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -909,7 +909,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 1, 5);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 1, 5);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -926,7 +926,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 1, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 1, 0);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,0,0,1);
 					}
@@ -944,7 +944,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 1, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 1, 0);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,0,0,1);
 					}
@@ -968,7 +968,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 1, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 1, 0);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,0,0,1);
 					}
@@ -1006,28 +1006,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(6,3,6,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 2, 3);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 2, 3);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 2, 4);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 2, 4);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}	
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 2, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 2, 2);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -1042,7 +1042,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 2, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 2, 2);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -1053,7 +1053,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 2, 6);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 2, 6);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -1063,28 +1063,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(6,2,6,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 2, 0);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 2, 0);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 2, 1);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 2, 1);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}		
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 2, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 2, 2);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -1099,7 +1099,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 2, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 2, 2);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -1110,7 +1110,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 2, 5);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 2, 5);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,2,0,0);
 					}
@@ -1127,7 +1127,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 2, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 2, 0);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,0,0,1);
 					}
@@ -1145,7 +1145,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 2, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 2, 0);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,0,0,1);
 					}
@@ -1169,7 +1169,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 2, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 2, 0);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,0,0,1);
 					}
@@ -1209,14 +1209,14 @@ with GFC_Control_Button
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						FactorCombine	= GColorCombine(Modulate,Source);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_BG;
-						Image			= GBitmap("../../../../Resource/Civ4/table_innerTB.tga", HVGrid, 1, 2, 0, 0);
+						Image			= GBitmap("Civ4/table_innerTB.tga", HVGrid, 1, 2, 0, 0);
 						Margin			= GRectMargin(0,32,0,0);
 						Indent			= GRectMargin(0,3,0,8);
 					}
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_panel.tga", HVGrid, 2, 4, 0, 0);
+						Image		=	GBitmap("Civ4/tab_panel.tga", HVGrid, 2, 4, 0, 0);
 						Margin		=	GRectMargin(8,8,8,8);
 					}
 				}
@@ -1227,14 +1227,14 @@ with GFC_Control_Button
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						FactorCombine	= GColorCombine(Modulate,Source);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_BG;
-						Image			= GBitmap("../../../../Resource/Civ4/table_innerTB.tga", HVGrid, 1, 2, 0, 0);
+						Image			= GBitmap("Civ4/table_innerTB.tga", HVGrid, 1, 2, 0, 0);
 						Margin			= GRectMargin(0,32,0,0);
 						Indent			= GRectMargin(0,3,0,8);
 					}
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_panel.tga", HVGrid, 2, 4, 0, 2);
+						Image		=	GBitmap("Civ4/tab_panel.tga", HVGrid, 2, 4, 0, 2);
 						Margin		=	GRectMargin(8,8,8,8);
 					}
 				}
@@ -1250,7 +1250,7 @@ with GFC_Control_Button
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_baseline_h.tga", HVGrid, 1, 4, 0, 0);
+						Image		=	GBitmap("Civ4/tab_baseline_h.tga", HVGrid, 1, 4, 0, 0);
 						Margin		=	GRectMargin(1,5,1,0);
 					}					
 				}						
@@ -1259,7 +1259,7 @@ with GFC_Control_Button
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_baseline_h.tga", HVGrid, 1, 4, 0, 2);
+						Image		=	GBitmap("Civ4/tab_baseline_h.tga", HVGrid, 1, 4, 0, 2);
 						Margin		=	GRectMargin(1,5,1,0);
 					}						
 				}					
@@ -1419,28 +1419,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(7,2,0,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 0, 3);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 0, 3);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 0, 4);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 0, 4);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}	
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 0, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 0, 2);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1455,7 +1455,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 0, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 0, 2);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1466,7 +1466,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 0, 6);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 0, 6);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1476,28 +1476,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(6,2,0,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 0, 0);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 0, 0);
 						Margin			= GRectMargin(4,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 0, 1);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 0, 1);
 						Margin			= GRectMargin(4,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}		
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 0, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 0, 2);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1512,7 +1512,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 0, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 0, 2);
 						Margin			= GRectMargin(4,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1523,7 +1523,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 0, 5);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 0, 5);
 						Margin			= GRectMargin(4,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1540,7 +1540,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 0, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 0, 0);
 						Margin			= GRectMargin(6,6,0,6);
 						Indent			= GRectMargin(0,0,1,0);
 					}
@@ -1558,7 +1558,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 0, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 0, 0);
 						Margin			= GRectMargin(6,6,0,6);
 						Indent			= GRectMargin(0,0,1,0);
 					}
@@ -1582,7 +1582,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 0, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 0, 0);
 						Margin			= GRectMargin(6,6,0,6);
 						Indent			= GRectMargin(0,0,1,0);
 					}
@@ -1620,28 +1620,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(7,2,0,6);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 1, 3);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 1, 3);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 1, 4);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 1, 4);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}	
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 1, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 1, 2);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1656,7 +1656,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 1, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 1, 2);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1667,7 +1667,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 1, 6);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 1, 6);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1677,28 +1677,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(6,2,0,6);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 1, 0);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 1, 0);
 						Margin			= GRectMargin(4,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 1, 1);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 1, 1);
 						Margin			= GRectMargin(4,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}		
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 1, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 1, 2);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1713,7 +1713,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 1, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 1, 2);
 						Margin			= GRectMargin(4,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1724,7 +1724,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 1, 5);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 1, 5);
 						Margin			= GRectMargin(4,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1741,7 +1741,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 1, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 1, 0);
 						Margin			= GRectMargin(6,6,0,6);
 						Indent			= GRectMargin(0,0,1,0);
 					}
@@ -1759,7 +1759,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 1, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 1, 0);
 						Margin			= GRectMargin(6,6,0,6);
 						Indent			= GRectMargin(0,0,1,0);
 					}
@@ -1783,7 +1783,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 1, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 1, 0);
 						Margin			= GRectMargin(6,6,0,6);
 						Indent			= GRectMargin(0,0,1,0);
 					}
@@ -1821,28 +1821,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg_off.tga", HVGrid, 1, 2, 0, 0);
+						Image			= GBitmap("Civ4/bg_off.tga", HVGrid, 1, 2, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(7,6,0,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 2, 3);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 2, 3);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 2, 4);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 2, 4);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}	
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 2, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 2, 2);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1857,7 +1857,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 2, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 2, 2);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1868,7 +1868,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 2, 6);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 2, 6);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1878,28 +1878,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(6,6,0,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 2, 0);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 2, 0);
 						Margin			= GRectMargin(4,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 2, 1);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 2, 1);
 						Margin			= GRectMargin(4,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}		
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 2, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 2, 2);
 						Margin			= GRectMargin(5,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1914,7 +1914,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 2, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 2, 2);
 						Margin			= GRectMargin(4,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1925,7 +1925,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 2, 5);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 2, 5);
 						Margin			= GRectMargin(4,6,1,6);
 						Indent			= GRectMargin(2,0,0,0);
 					}
@@ -1942,7 +1942,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 2, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 2, 0);
 						Margin			= GRectMargin(6,6,0,6);
 						Indent			= GRectMargin(0,0,1,0);
 					}
@@ -1960,7 +1960,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 2, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 2, 0);
 						Margin			= GRectMargin(6,6,0,6);
 						Indent			= GRectMargin(0,0,1,0);
 					}
@@ -1984,7 +1984,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 2, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 2, 0);
 						Margin			= GRectMargin(6,6,0,6);
 						Indent			= GRectMargin(0,0,1,0);
 					}
@@ -2024,14 +2024,14 @@ with GFC_Control_Button
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						FactorCombine	= GColorCombine(Modulate,Source);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_BG;
-						Image			= GBitmap("../../../../Resource/Civ4/table_innerLR.tga", HVGrid, 1, 2, 0, 0);
+						Image			= GBitmap("Civ4/table_innerLR.tga", HVGrid, 1, 2, 0, 0);
 						Margin			= GRectMargin(32,0,0,0);
 						Indent			= GRectMargin(3,0,8,0);
 					}
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_panel.tga", HVGrid, 2, 4, 1, 0);
+						Image		=	GBitmap("Civ4/tab_panel.tga", HVGrid, 2, 4, 1, 0);
 						Margin		=	GRectMargin(8,8,8,8);
 					}
 				}
@@ -2042,14 +2042,14 @@ with GFC_Control_Button
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						FactorCombine	= GColorCombine(Modulate,Source);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_BG;
-						Image			= GBitmap("../../../../Resource/Civ4/table_innerLR.tga", HVGrid, 1, 2, 0, 0);
+						Image			= GBitmap("Civ4/table_innerLR.tga", HVGrid, 1, 2, 0, 0);
 						Margin			= GRectMargin(32,0,0,0);
 						Indent			= GRectMargin(3,0,8,0);
 					}
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_panel.tga", HVGrid, 2, 4, 1, 2);
+						Image		=	GBitmap("Civ4/tab_panel.tga", HVGrid, 2, 4, 1, 2);
 						Margin		=	GRectMargin(8,8,8,8);
 					}
 				}
@@ -2065,7 +2065,7 @@ with GFC_Control_Button
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_baseline_v.tga", HVGrid, 1, 4, 0, 0);
+						Image		=	GBitmap("Civ4/tab_baseline_v.tga", HVGrid, 1, 4, 0, 0);
 						Margin		=	GRectMargin(5,1,0,1);
 					}					
 				}						
@@ -2074,7 +2074,7 @@ with GFC_Control_Button
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_baseline_v.tga", HVGrid, 1, 4, 0, 2);
+						Image		=	GBitmap("Civ4/tab_baseline_v.tga", HVGrid, 1, 4, 0, 2);
 						Margin		=	GRectMargin(5,1,0,1);
 					}						
 				}					
@@ -2220,28 +2220,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(6,0,6,3);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 3, 3);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 3, 3);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 3, 4);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 3, 4);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,0,0,2);
 					}	
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 3, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 3, 2);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2256,7 +2256,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 3, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 3, 2);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2267,7 +2267,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 3, 6);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 3, 6);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2277,28 +2277,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(6,0,6,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 3, 0);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 3, 0);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 3, 1);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 3, 1);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}		
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 3, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 3, 2);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2313,7 +2313,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 3, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 3, 2);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2324,7 +2324,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 3, 5);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 3, 5);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2341,7 +2341,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 3, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 3, 0);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,1,0,0);
 					}
@@ -2359,7 +2359,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 3, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 3, 0);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,1,0,0);
 					}
@@ -2383,7 +2383,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 3, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 3, 0);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,1,0,0);
 					}
@@ -2421,28 +2421,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(6,0,6,3);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 4, 3);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 4, 3);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 4, 4);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 4, 4);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,0,0,2);
 					}	
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 4, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 4, 2);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2457,7 +2457,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 4, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 4, 2);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2468,7 +2468,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 4, 6);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 4, 6);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2478,28 +2478,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(6,0,6,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 4, 0);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 4, 0);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 4, 1);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 4, 1);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}		
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 4, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 4, 2);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2514,7 +2514,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 4, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 4, 2);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2525,7 +2525,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 4, 5);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 4, 5);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2542,7 +2542,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 4, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 4, 0);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,1,0,0);
 					}
@@ -2560,7 +2560,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 4, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 4, 0);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,1,0,0);
 					}
@@ -2584,7 +2584,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 4, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 4, 0);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,1,0,0);
 					}
@@ -2622,28 +2622,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(6,0,6,3);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 5, 3);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 5, 3);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 5, 4);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 5, 4);
 						Margin			= GRectMargin(6,4,6,1);
 						Indent			= GRectMargin(0,0,0,2);
 					}	
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 5, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 5, 2);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2658,7 +2658,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 5, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 5, 2);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2669,7 +2669,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 5, 6);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 5, 6);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2679,28 +2679,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(6,0,6,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 5, 0);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 5, 0);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 5, 1);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 5, 1);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}		
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 5, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 5, 2);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2715,7 +2715,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 5, 2);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 5, 2);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2726,7 +2726,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB.tga", HVGrid, 6, 7, 5, 5);
+						Image			= GBitmap("Civ4/tabTB.tga", HVGrid, 6, 7, 5, 5);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,0,0,2);
 					}
@@ -2743,7 +2743,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 5, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 5, 0);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,1,0,0);
 					}
@@ -2761,7 +2761,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 5, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 5, 0);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,1,0,0);
 					}
@@ -2785,7 +2785,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabTB_focus.tga", HVGrid, 6, 1, 5, 0);
+						Image			= GBitmap("Civ4/tabTB_focus.tga", HVGrid, 6, 1, 5, 0);
 						Margin			= GRectMargin(6,1,6,4);
 						Indent			= GRectMargin(0,1,0,0);
 					}
@@ -2825,14 +2825,14 @@ with GFC_Control_Button
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						FactorCombine	= GColorCombine(Modulate,Source);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_BG;
-						Image			= GBitmap("../../../../Resource/Civ4/table_innerTB.tga", HVGrid, 1, 2, 0, 1);
+						Image			= GBitmap("Civ4/table_innerTB.tga", HVGrid, 1, 2, 0, 1);
 						Margin			= GRectMargin(0,0,0,32);
 						Indent			= GRectMargin(0,8,0,3);
 					}
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_panel.tga", HVGrid, 2, 4, 0, 1);
+						Image		=	GBitmap("Civ4/tab_panel.tga", HVGrid, 2, 4, 0, 1);
 						Margin		=	GRectMargin(8,8,8,8);
 					}
 				}
@@ -2843,14 +2843,14 @@ with GFC_Control_Button
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						FactorCombine	= GColorCombine(Modulate,Source);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_BG;
-						Image			= GBitmap("../../../../Resource/Civ4/table_innerTB.tga", HVGrid, 1, 2, 0, 1);
+						Image			= GBitmap("Civ4/table_innerTB.tga", HVGrid, 1, 2, 0, 1);
 						Margin			= GRectMargin(0,0,0,32);
 						Indent			= GRectMargin(0,8,0,3);
 					}
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_panel.tga", HVGrid, 2, 4, 0, 3);
+						Image		=	GBitmap("Civ4/tab_panel.tga", HVGrid, 2, 4, 0, 3);
 						Margin		=	GRectMargin(8,8,8,8);
 					}
 				}
@@ -2866,7 +2866,7 @@ with GFC_Control_Button
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_baseline_h.tga", HVGrid, 1, 4, 0, 1);
+						Image		=	GBitmap("Civ4/tab_baseline_h.tga", HVGrid, 1, 4, 0, 1);
 						Margin		=	GRectMargin(1,0,1,5);
 					}						
 				}						
@@ -2875,7 +2875,7 @@ with GFC_Control_Button
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_baseline_h.tga", HVGrid, 1, 4, 0, 3);
+						Image		=	GBitmap("Civ4/tab_baseline_h.tga", HVGrid, 1, 4, 0, 3);
 						Margin		=	GRectMargin(1,0,1,5);
 					}							
 				}					
@@ -3023,28 +3023,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(0,2,7,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 3, 3);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 3, 3);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 3, 4);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 3, 4);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}	
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 3, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 3, 2);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3059,7 +3059,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 3, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 3, 2);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3070,7 +3070,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 3, 6);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 3, 6);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3080,28 +3080,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(0,2,6,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 3, 0);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 3, 0);
 						Margin			= GRectMargin(1,6,4,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 3, 1);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 3, 1);
 						Margin			= GRectMargin(1,6,4,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}		
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 3, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 3, 2);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3116,7 +3116,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 3, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 3, 2);
 						Margin			= GRectMargin(1,6,4,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3127,7 +3127,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 3, 5);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 3, 5);
 						Margin			= GRectMargin(1,6,4,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3144,7 +3144,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 3, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 3, 0);
 						Margin			= GRectMargin(0,6,6,6);
 						Indent			= GRectMargin(1,0,0,0);
 					}
@@ -3162,7 +3162,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 3, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 3, 0);
 						Margin			= GRectMargin(0,6,6,6);
 						Indent			= GRectMargin(1,0,0,0);
 					}
@@ -3186,7 +3186,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 3, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 3, 0);
 						Margin			= GRectMargin(0,6,6,6);
 						Indent			= GRectMargin(1,0,0,0);
 					}
@@ -3224,28 +3224,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(0,2,7,6);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 4, 3);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 4, 3);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 4, 4);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 4, 4);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}	
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 4, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 4, 2);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3260,7 +3260,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 4, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 4, 2);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3271,7 +3271,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 4, 6);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 4, 6);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3281,28 +3281,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(0,2,6,6);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 4, 0);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 4, 0);
 						Margin			= GRectMargin(1,6,4,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 4, 1);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 4, 1);
 						Margin			= GRectMargin(1,6,4,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}		
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 4, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 4, 2);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3317,7 +3317,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 4, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 4, 2);
 						Margin			= GRectMargin(1,6,4,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3328,7 +3328,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 4, 5);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 4, 5);
 						Margin			= GRectMargin(1,6,4,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3345,7 +3345,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 4, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 4, 0);
 						Margin			= GRectMargin(0,6,6,6);
 						Indent			= GRectMargin(1,0,0,0);
 					}
@@ -3363,7 +3363,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 4, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 4, 0);
 						Margin			= GRectMargin(0,6,6,6);
 						Indent			= GRectMargin(1,0,0,0);
 					}
@@ -3387,7 +3387,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 4, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 4, 0);
 						Margin			= GRectMargin(0,6,6,6);
 						Indent			= GRectMargin(1,0,0,0);
 					}
@@ -3425,28 +3425,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg_off.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(0,6,7,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 5, 3);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 5, 3);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 5, 4);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 5, 4);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}	
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 5, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 5, 2);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3461,7 +3461,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 5, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 5, 2);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3472,7 +3472,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 5, 6);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 5, 6);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3482,28 +3482,28 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-						Image			= GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+						Image			= GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 						Margin			= GRectMargin(0,0,0,0);
 						Indent			= GRectMargin(0,6,6,2);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 5, 0);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 5, 0);
 						Margin			= GRectMargin(1,6,4,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 5, 1);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 5, 1);
 						Margin			= GRectMargin(1,6,4,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}		
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 5, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 5, 2);
 						Margin			= GRectMargin(1,6,5,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3518,7 +3518,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(Add,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 5, 2);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 5, 2);
 						Margin			= GRectMargin(1,6,4,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3529,7 +3529,7 @@ with GFC_Control_Button
 					layer {
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR.tga", HVGrid, 6, 7, 5, 5);
+						Image			= GBitmap("Civ4/tabLR.tga", HVGrid, 6, 7, 5, 5);
 						Margin			= GRectMargin(1,6,4,6);
 						Indent			= GRectMargin(0,0,2,0);
 					}
@@ -3546,7 +3546,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 5, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 5, 0);
 						Margin			= GRectMargin(0,6,6,6);
 						Indent			= GRectMargin(1,0,0,0);
 					}
@@ -3564,7 +3564,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 5, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 5, 0);
 						Margin			= GRectMargin(0,6,6,6);
 						Indent			= GRectMargin(1,0,0,0);
 					}
@@ -3588,7 +3588,7 @@ with GFC_Control_Button
 						FactorCombine	= GColorCombine(Modulate,Modulate);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 						LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-						Image			= GBitmap("../../../../Resource/Civ4/tabLR_focus.tga", HVGrid, 6, 1, 5, 0);
+						Image			= GBitmap("Civ4/tabLR_focus.tga", HVGrid, 6, 1, 5, 0);
 						Margin			= GRectMargin(0,6,6,6);
 						Indent			= GRectMargin(1,0,0,0);
 					}
@@ -3628,14 +3628,14 @@ with GFC_Control_Button
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						FactorCombine	= GColorCombine(Modulate,Source);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_BG;
-						Image			= GBitmap("../../../../Resource/Civ4/table_innerLR.tga", HVGrid, 1, 2, 0, 1);
+						Image			= GBitmap("Civ4/table_innerLR.tga", HVGrid, 1, 2, 0, 1);
 						Margin			= GRectMargin(0,0,32,0);
 						Indent			= GRectMargin(8,0,3,0);
 					}
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_panel.tga", HVGrid, 2, 4, 1, 1);
+						Image		=	GBitmap("Civ4/tab_panel.tga", HVGrid, 2, 4, 1, 1);
 						Margin		=	GRectMargin(8,8,8,8);
 					}
 				}
@@ -3646,14 +3646,14 @@ with GFC_Control_Button
 						DestCombine		= GColorCombine(BlendSource,Disable);
 						FactorCombine	= GColorCombine(Modulate,Source);
 						FactorColor		= SF_CtrlTheme_Civ4_Control_Color_BG;
-						Image			= GBitmap("../../../../Resource/Civ4/table_innerLR.tga", HVGrid, 1, 2, 0, 1);
+						Image			= GBitmap("Civ4/table_innerLR.tga", HVGrid, 1, 2, 0, 1);
 						Margin			= GRectMargin(0,0,32,0);
 						Indent			= GRectMargin(8,0,3,0);
 					}
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_panel.tga", HVGrid, 2, 4, 1, 3);
+						Image		=	GBitmap("Civ4/tab_panel.tga", HVGrid, 2, 4, 1, 3);
 						Margin		=	GRectMargin(8,8,8,8);
 					}
 				}
@@ -3669,7 +3669,7 @@ with GFC_Control_Button
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_baseline_v.tga", HVGrid, 1, 4, 0, 1);
+						Image		=	GBitmap("Civ4/tab_baseline_v.tga", HVGrid, 1, 4, 0, 1);
 						Margin		=	GRectMargin(0,1,5,1);
 					}						
 				}						
@@ -3678,7 +3678,7 @@ with GFC_Control_Button
 					layer {
 						LayerFlags  =	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
 						DestCombine	=	GColorCombine(BlendSource,Disable);
-						Image		=	GBitmap("../../../../Resource/Civ4/tab_baseline_v.tga", HVGrid, 1, 4, 0, 3);
+						Image		=	GBitmap("Civ4/tab_baseline_v.tga", HVGrid, 1, 4, 0, 3);
 						Margin		=	GRectMargin(0,1,5,1);
 					}						
 				}					

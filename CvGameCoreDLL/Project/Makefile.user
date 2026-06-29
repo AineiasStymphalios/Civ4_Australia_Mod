@@ -1,3 +1,3 @@
-TOOLKIT=
-PSDK=
-CIV4_PATH=
+TOOLKIT=Q:\Program Files (x86)\Civ4SDK\Microsoft Visual C++ Toolkit 2003
+PSDK=Q:\Program Files (x86)\Civ4SDK\WindowsSDK
+CIV4_PATH=Q:\Program Files (x86)\Civ4SDK

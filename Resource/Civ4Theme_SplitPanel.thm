@@ -21,7 +21,7 @@ For information regarding GFC Commercial License Agreements go to:
 
 /* advc.002b: Copied from BtS/Resource/Themes/Civ4. Changed the tga
    paths based on ancestral's tutorial in order to avoid copies of all
-   the UI graphics. Prefixed each path with "../../../../Resource/". */
+   the UI graphics. Paths now resolve through the Resource root. */
 
 // *** Main SplitPanel control namespace 
 
@@ -233,7 +233,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_VNormal_DividerButton_Style
 			layer {
 				LayerFlags		= 	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
 				DestCombine		= 	GColorCombine(BlendSource,Disable);
-				Image			= 	GBitmap("../../../../Resource/Civ4/split_panel.tga", HVGrid, 1, 2, 0, 0);
+				Image			= 	GBitmap("Civ4/split_panel.tga", HVGrid, 1, 2, 0, 0);
 				Margin			= 	GRectMargin(0,0,0,0);
 			}
 		}
@@ -270,7 +270,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_HNormal_DividerButton_Style
 			layer {
 				LayerFlags		= 	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR);
 				DestCombine		= 	GColorCombine(BlendSource,Disable);
-				Image			= 	GBitmap("../../../../Resource/Civ4/split_panel.tga", HVGrid, 1, 2, 0, 1);
+				Image			= 	GBitmap("Civ4/split_panel.tga", HVGrid, 1, 2, 0, 1);
 				Margin			= 	GRectMargin(0,0,0,0);
 			}
 		}
@@ -309,7 +309,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_VNormal_OneTouchUpButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 0, 0);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 0, 0);
 			}			
 		}				
 		.Rollover		
@@ -317,7 +317,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_VNormal_OneTouchUpButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 0, 2);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 0, 2);
 			}			
 		}				
 		.Press		
@@ -325,7 +325,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_VNormal_OneTouchUpButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 0, 1);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 0, 1);
 			}			
 		}				
 		.Disable		
@@ -333,7 +333,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_VNormal_OneTouchUpButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 0, 3);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 0, 3);
 			}			
 		}			
 	}
@@ -358,7 +358,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_VNormal_OneTouchDownButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 1, 0);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 1, 0);
 			}			
 		}				
 		.Rollover		
@@ -366,7 +366,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_VNormal_OneTouchDownButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 1, 2);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 1, 2);
 			}			
 		}				
 		.Press		
@@ -374,7 +374,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_VNormal_OneTouchDownButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 1, 1);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 1, 1);
 			}			
 		}				
 		.Disable		
@@ -382,7 +382,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_VNormal_OneTouchDownButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 1, 3);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 1, 3);
 			}			
 		}			
 	}
@@ -407,7 +407,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_HNormal_OneTouchLeftButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 2, 0);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 2, 0);
 			}			
 		}				
 		.Rollover		
@@ -415,7 +415,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_HNormal_OneTouchLeftButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 2, 2);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 2, 2);
 			}			
 		}				
 		.Press		
@@ -423,7 +423,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_HNormal_OneTouchLeftButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 2, 1);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 2, 1);
 			}			
 		}				
 		.Disable		
@@ -431,7 +431,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_HNormal_OneTouchLeftButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 2, 3);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 2, 3);
 			}			
 		}			
 	}
@@ -456,7 +456,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_HNormal_OneTouchRightButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 3, 0);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 3, 0);
 			}			
 		}				
 		.Rollover		
@@ -464,7 +464,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_HNormal_OneTouchRightButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 3, 2);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 3, 2);
 			}			
 		}				
 		.Press		
@@ -472,7 +472,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_HNormal_OneTouchRightButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 3, 1);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 3, 1);
 			}			
 		}				
 		.Disable		
@@ -480,7 +480,7 @@ style SF_CtrlTheme_Civ4_Control_SplitPanel_HNormal_OneTouchRightButton_Style
 			layer {
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
 				DestCombine		= GColorCombine(BlendSource,Disable);					
-				Center			= GBitmap("../../../../Resource/Civ4/split_arrows.tga", HVGrid, 4, 4, 3, 3);
+				Center			= GBitmap("Civ4/split_arrows.tga", HVGrid, 4, 4, 3, 3);
 			}
 		}
 	}

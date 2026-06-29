@@ -21,7 +21,7 @@ For information regarding GFC Commercial License Agreements go to:
 
 /* advc.002b: Copied from BtS/Resource/Themes/Civ4. Changed the tga
    paths based on ancestral's tutorial in order to avoid copies of all
-   the UI graphics. Prefixed each path with "../../../../Resource/". */
+   the UI graphics. Paths now resolve through the Resource root. */
 
 // *** Main Progress control namespace 
 
@@ -143,7 +143,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_VBorder_Default
 	{
 		DestCombine		= GColorCombine(BlendSource,Disable);
 		LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-		Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 1, 1);
+		Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 1, 1);
 		Indent			= GRectMargin(3,0,0,0);
 		Margin			= GRectMargin(5,5,8,5);
 	}
@@ -154,7 +154,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_VBorder_Disable
 	{
 		DestCombine		= GColorCombine(BlendSource,Disable);
 		LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-		Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 3, 1);
+		Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 3, 1);
 		Indent			= GRectMargin(3,0,0,0);
 		Margin			= GRectMargin(5,5,8,5);
 	}
@@ -165,7 +165,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_VInner_Default
 	{
 		DestCombine		= GColorCombine(BlendSource,Disable);
 		LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-		Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 1, 0);
+		Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 1, 0);
 		Indent			= GRectMargin(3,0,0,0);
 		Margin			= GRectMargin(5,5,8,5);
 	}
@@ -175,7 +175,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_VInner_Default
 		LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
 		FactorCombine	= GColorCombine(Modulate,Modulate);
 		FactorColor		= GColor(0,0,0,64);
-		Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 1, 2);
+		Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 1, 2);
 		Indent			= GRectMargin(3,0,0,0);
 		Margin			= GRectMargin(5,5,8,5);
 	}
@@ -187,7 +187,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HBorder_Default
 	{
 		DestCombine		= GColorCombine(BlendSource,Disable);
 		LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-		Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 0, 1);
+		Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 0, 1);
 		Indent			= GRectMargin(0,3,0,0);
 		Margin			= GRectMargin(5,5,5,8);
 	}
@@ -198,7 +198,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HBorder_Disable
 	{
 		DestCombine		= GColorCombine(BlendSource,Disable);
 		LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-		Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 2, 1);
+		Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 2, 1);
 		Indent			= GRectMargin(0,3,0,0);
 		Margin			= GRectMargin(5,5,5,8);
 	}
@@ -209,7 +209,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 	{
 		DestCombine		= GColorCombine(BlendSource,Disable);
 		LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-		Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 0, 0);
+		Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 0, 0);
 		Indent			= GRectMargin(0,3,0,0);
 		Margin			= GRectMargin(5,5,5,8);
 	}
@@ -219,7 +219,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 		LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_BILINEAR);
 		FactorCombine	= GColorCombine(Modulate, Modulate);
 		FactorColor		= GColor(0,0,0,64);
-		Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 0, 2);
+		Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 0, 2);
 		Indent			= GRectMargin(0,3,0,0);
 		Margin			= GRectMargin(5,5,5,8);
 	}
@@ -239,7 +239,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 				{
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 0, 0);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 0, 0);
 					Indent			= GRectMargin(0,3,0,0);
 					Margin			= GRectMargin(5,5,5,8);
 				}
@@ -250,7 +250,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 				{
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 2, 0);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 2, 0);
 					Indent			= GRectMargin(0,3,0,0);
 					Margin			= GRectMargin(5,5,5,8);
 				}
@@ -265,7 +265,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 				{
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 0, 0);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 0, 0);
 					Indent			= GRectMargin(0,3,0,0);
 					Margin			= GRectMargin(5,5,5,8);
 				}
@@ -275,7 +275,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
 					FactorCombine	= GColorCombine(Modulate,Source);
 					FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Fill;
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 0, 2);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 0, 2);
 					Indent			= GRectMargin(0,3,0,0);
 					Margin			= GRectMargin(5,5,5,8);
 				}
@@ -286,7 +286,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 				{
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 2, 0);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 2, 0);
 					Indent			= GRectMargin(0,3,0,0);
 					Margin			= GRectMargin(5,5,5,8);
 				}
@@ -296,7 +296,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
 					FactorCombine	= GColorCombine(Modulate,Source);
 					FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Fill;
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 2, 2);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 2, 2);
 					Indent			= GRectMargin(0,3,0,0);
 					Margin			= GRectMargin(5,5,5,8);
 				}
@@ -310,7 +310,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 				{
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 0, 0);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 0, 0);
 					Indent			= GRectMargin(0,3,0,0);
 					Margin			= GRectMargin(5,5,5,8);
 				}
@@ -320,7 +320,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
 					FactorCombine	= GColorCombine(Modulate,Source);
 					FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Fill;
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 0, 2);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 0, 2);
 					Indent			= GRectMargin(0,3,0,0);
 					Margin			= GRectMargin(5,5,5,8);
 				}
@@ -331,7 +331,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 				{
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 2, 0);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 2, 0);
 					Indent			= GRectMargin(0,3,0,0);
 					Margin			= GRectMargin(5,5,5,8);
 				}
@@ -341,7 +341,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
 					FactorCombine	= GColorCombine(Modulate,Source);
 					FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Fill;
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 2, 2);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 2, 2);
 					Indent			= GRectMargin(0,3,0,0);
 					Margin			= GRectMargin(5,5,5,8);
 				}
@@ -365,7 +365,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 				{
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 1, 0);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 1, 0);
 					Indent			= GRectMargin(3,0,0,0);
 					Margin			= GRectMargin(5,5,8,5);
 				}
@@ -376,7 +376,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 				{
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 3, 0);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 3, 0);
 					Indent			= GRectMargin(3,0,0,0);
 					Margin			= GRectMargin(5,5,8,5);
 				}
@@ -390,7 +390,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 				{
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 1, 0);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 1, 0);
 					Indent			= GRectMargin(3,0,0,0);
 					Margin			= GRectMargin(5,5,8,5);
 				}
@@ -400,7 +400,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
 					FactorCombine	= GColorCombine(Modulate,Source);
 					FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Fill;
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 1, 2);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 1, 2);
 					Indent			= GRectMargin(3,0,0,0);
 					Margin			= GRectMargin(5,5,8,5);
 				}
@@ -411,7 +411,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 				{
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 3, 0);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 3, 0);
 					Indent			= GRectMargin(3,0,0,0);
 					Margin			= GRectMargin(5,5,8,5);
 				}
@@ -421,7 +421,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
 					FactorCombine	= GColorCombine(Modulate,Source);
 					FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Fill;
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 3, 2);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 3, 2);
 					Indent			= GRectMargin(3,0,0,0);
 					Margin			= GRectMargin(5,5,8,5);
 				}
@@ -435,7 +435,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 				{
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 1, 0);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 1, 0);
 					Indent			= GRectMargin(3,0,0,0);
 					Margin			= GRectMargin(5,5,8,5);
 				}
@@ -445,7 +445,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
 					FactorCombine	= GColorCombine(Modulate,Source);
 					FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Fill;
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 1, 2);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 1, 2);
 					Indent			= GRectMargin(3,0,0,0);
 					Margin			= GRectMargin(5,5,8,5);
 				}
@@ -456,7 +456,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 				{
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 3, 0);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 3, 0);
 					Indent			= GRectMargin(3,0,0,0);
 					Margin			= GRectMargin(5,5,8,5);
 				}
@@ -466,7 +466,7 @@ skin SF_CtrlTheme_Civ4_Control_Progress_HInner_Default
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
 					FactorCombine	= GColorCombine(Modulate,Source);
 					FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Fill;
-					Image			= GBitmap("../../../../Resource/Civ4/progress.tga", HVGrid, 4, 3, 3, 2);
+					Image			= GBitmap("Civ4/progress.tga", HVGrid, 4, 3, 3, 2);
 					Indent			= GRectMargin(3,0,0,0);
 					Margin			= GRectMargin(5,5,8,5);
 				}

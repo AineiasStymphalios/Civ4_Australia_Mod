@@ -21,7 +21,7 @@ For information regarding GFC Commercial License Agreements go to:
 
 /* advc.002b: Copied from BtS/Resource/Themes/Civ4. Changed the tga
    paths based on ancestral's tutorial in order to avoid copies of all
-   the UI graphics. Prefixed each path with "../../../../Resource/". */
+   the UI graphics. Paths now resolve through the Resource root. */
 
 // *** Main Scroll control namespace 
 
@@ -207,13 +207,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_UpButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 0, 0);
+				Image			= GBitmap("Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 0, 0);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 0, 0);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 0, 0);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(0,0,0,4);
 			}
@@ -223,13 +223,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_UpButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 0, 0);
+				Image			= GBitmap("Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 0, 0);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 0, 1);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 0, 1);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(0,0,0,4);
 			}			
@@ -239,13 +239,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_UpButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 0, 0);
+				Image			= GBitmap("Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 0, 0);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 0, 1);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 0, 1);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(0,0,0,6);
 			}	
@@ -255,13 +255,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_UpButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 0, 1);
+				Image			= GBitmap("Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 0, 1);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 0, 2);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 0, 2);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(0,0,0,4);
 			}	
@@ -271,10 +271,10 @@ style SF_CtrlTheme_Civ4_Control_Scroll_UpButton_Style
 	// Images to use for the scroll buttons
 	/*with GFC_Control_Button_Image
 	{
-		.Default					=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 0);
-		.Rollover					=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 0);
-		.Press						=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 0);
-		.Disable					=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 1, 0);
+		.Default					=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 0);
+		.Rollover					=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 0);
+		.Press						=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 0);
+		.Disable					=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 1, 0);
 		}*/
 
 	map GFC_CtrlTheme_Bitmap_Control_Button		= GFC_Control_DefaultButton_Style;
@@ -295,13 +295,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_DownButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 1, 0);
+				Image			= GBitmap("Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 1, 0);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 1, 0);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 1, 0);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(0,6,0,0);
 			}
@@ -311,13 +311,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_DownButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 1, 0);
+				Image			= GBitmap("Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 1, 0);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 1, 1);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 1, 1);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(0,6,0,0);
 			}			
@@ -327,13 +327,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_DownButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 1, 0);
+				Image			= GBitmap("Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 1, 0);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 1, 1);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 1, 1);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(0,8,0,0);
 			}	
@@ -343,13 +343,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_DownButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 1, 1);
+				Image			= GBitmap("Civ4/scroll_btn_v.tga", HVGrid, 4, 2, 1, 1);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 1, 2);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 1, 2);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(0,6,0,0);
 			}	
@@ -359,10 +359,10 @@ style SF_CtrlTheme_Civ4_Control_Scroll_DownButton_Style
 	// Images to use for the scroll buttons
 	/*with GFC_Control_Button_Image
 	{
-		.Default					=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 1);
-		.Rollover					=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 1);
-		.Press						=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 1);
-		.Disable					=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 1, 1);
+		.Default					=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 1);
+		.Rollover					=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 1);
+		.Press						=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 1);
+		.Disable					=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 1, 1);
 		}*/				
 
 	map GFC_CtrlTheme_Bitmap_Control_Button		= GFC_Control_DefaultButton_Style;
@@ -383,13 +383,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_LeftButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 0, 0);
+				Image			= GBitmap("Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 0, 0);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 2, 0);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 2, 0);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(0,0,4,0);
 			}
@@ -399,13 +399,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_LeftButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 0, 0);
+				Image			= GBitmap("Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 0, 0);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 2, 1);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 2, 1);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(0,0,4,0);
 			}			
@@ -415,13 +415,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_LeftButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 0, 0);
+				Image			= GBitmap("Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 0, 0);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 2, 1);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 2, 1);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(0,0,6,0);
 			}	
@@ -431,13 +431,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_LeftButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 0, 1);
+				Image			= GBitmap("Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 0, 1);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 2, 2);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 2, 2);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(0,0,4,0);
 			}	
@@ -447,10 +447,10 @@ style SF_CtrlTheme_Civ4_Control_Scroll_LeftButton_Style
 	// Images to use for the scroll buttons
 	/*with GFC_Control_Button_Image
 	{	
-		.Default					=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 2);
-		.Rollover					=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 2);
-		.Press						=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 2);
-		.Disable					=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 1, 2);
+		.Default					=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 2);
+		.Rollover					=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 2);
+		.Press						=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 2);
+		.Disable					=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 1, 2);
 		}*/
 
 	map GFC_CtrlTheme_Bitmap_Control_Button		= GFC_Control_DefaultButton_Style;
@@ -471,13 +471,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_RightButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 1, 0);
+				Image			= GBitmap("Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 1, 0);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 3, 0);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 3, 0);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(6,0,0,0);
 			}
@@ -487,13 +487,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_RightButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 1, 0);
+				Image			= GBitmap("Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 1, 0);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 3, 1);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 3, 1);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(6,0,0,0);
 			}			
@@ -503,13 +503,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_RightButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 1, 0);
+				Image			= GBitmap("Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 1, 0);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 3, 1);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 3, 1);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(8,0,0,0);
 			}	
@@ -519,13 +519,13 @@ style SF_CtrlTheme_Civ4_Control_Scroll_RightButton_Style
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 1, 1);
+				Image			= GBitmap("Civ4/scroll_btn_h.tga", HVGrid, 4, 2, 1, 1);
 				Margin			= GRectMargin(6,6,6,6);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Source);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_FIXED);
-				Image			= GBitmap("../../../../Resource/Civ4/scroll_arrows.tga", HVGrid, 4, 3, 3, 2);
+				Image			= GBitmap("Civ4/scroll_arrows.tga", HVGrid, 4, 3, 3, 2);
 				Margin			= GRectMargin(0,0,0,0);
 				Indent			= GRectMargin(6,0,0,0);
 			}	
@@ -535,10 +535,10 @@ style SF_CtrlTheme_Civ4_Control_Scroll_RightButton_Style
 	// Images to use for the scroll buttons
 	/*with GFC_Control_Button_Image
 	{
-		.Default					=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 3);
-		.Rollover					=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 3);
-		.Press						=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 3);
-		.Disable					=	GBitmap("../../../../Resource/Civ4/Scrollarrows.tga", HVGrid, 2, 4, 1, 3);
+		.Default					=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 3);
+		.Rollover					=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 3);
+		.Press						=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 0, 3);
+		.Disable					=	GBitmap("Civ4/Scrollarrows.tga", HVGrid, 2, 4, 1, 3);
 		}*/
 
 	map GFC_CtrlTheme_Bitmap_Control_Button		= GFC_Control_DefaultButton_Style;
@@ -561,21 +561,21 @@ style SF_CtrlTheme_Civ4_Control_Scroll_VGripButton_Style
 			layer {
 				DestCombine		=	GColorCombine(BlendSource,Disable);
 				LayerFlags		=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE);
-				Image			=	GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+				Image			=	GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 				Margin			=	GRectMargin(0,0,0,0);
 				Indent			=	GRectMargin(2,4,2,4);
 			}
 			layer {
 				DestCombine		=	GColorCombine(BlendSource,Disable);
 				LayerFlags		=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			=	GBitmap("../../../../Resource/Civ4/scroll_grip.tga", HVGrid, 2, 4, 0, 0);
+				Image			=	GBitmap("Civ4/scroll_grip.tga", HVGrid, 2, 4, 0, 0);
 				Margin			=	GRectMargin(4,4,4,4);
 				Indent			=	GRectMargin(2,0,2,0);
 			}
 			layer {
 				DestCombine		=	GColorCombine(BlendSource,Disable);
 				LayerFlags		=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			=	GBitmap("../../../../Resource/Civ4/scroll_grip.tga", HVGrid, 2, 4, 0, 1);
+				Image			=	GBitmap("Civ4/scroll_grip.tga", HVGrid, 2, 4, 0, 1);
 				Margin			=	GRectMargin(4,4,4,4);
 				Indent			=	GRectMargin(2,0,2,0);
 			}
@@ -589,7 +589,7 @@ style SF_CtrlTheme_Civ4_Control_Scroll_VGripButton_Style
 			layer {
 				DestCombine		= 	GColorCombine(Add,Disable);
 				LayerFlags		= 	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-				Image			=	GBitmap("../../../../Resource/Civ4/scroll_grip.tga", HVGrid, 2, 4, 0, 2);
+				Image			=	GBitmap("Civ4/scroll_grip.tga", HVGrid, 2, 4, 0, 2);
 				Margin			=	GRectMargin(4,4,4,4);
 				Indent			=	GRectMargin(2,0,2,0);
 			}					
@@ -600,14 +600,14 @@ style SF_CtrlTheme_Civ4_Control_Scroll_VGripButton_Style
 			layer {
 				DestCombine		=	GColorCombine(BlendSource,Disable);
 				LayerFlags		=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE);
-				Image			=	GBitmap("../../../../Resource/Civ4/bg_header.tga", HVGrid, 1, 1, 0, 0);
+				Image			=	GBitmap("Civ4/bg_header.tga", HVGrid, 1, 1, 0, 0);
 				Margin			=	GRectMargin(0,0,0,0);
 				Indent			=	GRectMargin(2,4,2,4);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			=	GBitmap("../../../../Resource/Civ4/scroll_grip.tga", HVGrid, 2, 4, 0, 3);
+				Image			=	GBitmap("Civ4/scroll_grip.tga", HVGrid, 2, 4, 0, 3);
 				Margin			=	GRectMargin(4,4,4,4);
 				Indent			=	GRectMargin(2,0,2,0);
 			}
@@ -650,21 +650,21 @@ style SF_CtrlTheme_Civ4_Control_Scroll_HGripButton_Style
 			layer {
 				DestCombine		=	GColorCombine(BlendSource,Disable);
 				LayerFlags		=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE);
-				Image			=	GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+				Image			=	GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 				Margin			=	GRectMargin(0,0,0,0);
 				Indent			=	GRectMargin(4,2,4,2);
 			}
 			layer {
 				DestCombine		=	GColorCombine(BlendSource,Disable);
 				LayerFlags		=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			=	GBitmap("../../../../Resource/Civ4/scroll_grip.tga", HVGrid, 2, 4, 1, 0);
+				Image			=	GBitmap("Civ4/scroll_grip.tga", HVGrid, 2, 4, 1, 0);
 				Margin			=	GRectMargin(4,4,4,4);
 				Indent			=	GRectMargin(0,2,0,2);
 			}
 			layer {
 				DestCombine		=	GColorCombine(BlendSource,Disable);
 				LayerFlags		=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			=	GBitmap("../../../../Resource/Civ4/scroll_grip.tga", HVGrid, 2, 4, 1, 1);
+				Image			=	GBitmap("Civ4/scroll_grip.tga", HVGrid, 2, 4, 1, 1);
 				Margin			=	GRectMargin(4,4,4,4);
 				Indent			=	GRectMargin(0,2,0,2);
 			}
@@ -678,7 +678,7 @@ style SF_CtrlTheme_Civ4_Control_Scroll_HGripButton_Style
 			layer {
 				DestCombine		= 	GColorCombine(Add,Disable);
 				LayerFlags		= 	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-				Image			=	GBitmap("../../../../Resource/Civ4/scroll_grip.tga", HVGrid, 2, 4, 1, 2);
+				Image			=	GBitmap("Civ4/scroll_grip.tga", HVGrid, 2, 4, 1, 2);
 				Margin			=	GRectMargin(4,4,4,4);
 				Indent			=	GRectMargin(0,2,0,2);
 			}					
@@ -689,14 +689,14 @@ style SF_CtrlTheme_Civ4_Control_Scroll_HGripButton_Style
 			layer {
 				DestCombine		=	GColorCombine(BlendSource,Disable);
 				LayerFlags		=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE);
-				Image			=	GBitmap("../../../../Resource/Civ4/bg_header.tga", HVGrid, 1, 1, 0, 0);
+				Image			=	GBitmap("Civ4/bg_header.tga", HVGrid, 1, 1, 0, 0);
 				Margin			=	GRectMargin(0,0,0,0);
 				Indent			=	GRectMargin(4,2,4,2);
 			}
 			layer {
 				DestCombine		= GColorCombine(BlendSource,Disable);
 				LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-				Image			=	GBitmap("../../../../Resource/Civ4/scroll_grip.tga", HVGrid, 2, 4, 1, 3);
+				Image			=	GBitmap("Civ4/scroll_grip.tga", HVGrid, 2, 4, 1, 3);
 				Margin			=	GRectMargin(4,4,4,4);
 				Indent			=	GRectMargin(0,2,0,2);
 			}
@@ -752,7 +752,7 @@ style SF_CtrlTheme_Civ4_Control_Scroll_HGripButton_Style
 				layer {					
 					DestCombine		=	GColorCombine(BlendSource,Disable);
 					LayerFlags		=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			=	GBitmap("../../../../Resource/Civ4/scroll_track.tga", HVGrid, 2, 3, 1, 0);
+					Image			=	GBitmap("Civ4/scroll_track.tga", HVGrid, 2, 3, 1, 0);
 					Margin			=	GRectMargin(1,6,1,6);
 				}
 			}
@@ -762,7 +762,7 @@ style SF_CtrlTheme_Civ4_Control_Scroll_HGripButton_Style
 				layer {					
 					DestCombine		=	GColorCombine(BlendSource,Disable);
 					LayerFlags		=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			=	GBitmap("../../../../Resource/Civ4/scroll_track.tga", HVGrid, 2, 3, 1, 1);
+					Image			=	GBitmap("Civ4/scroll_track.tga", HVGrid, 2, 3, 1, 1);
 					Margin			=	GRectMargin(1,6,1,6);
 				}			
 			}						
@@ -771,7 +771,7 @@ style SF_CtrlTheme_Civ4_Control_Scroll_HGripButton_Style
 				layer {					
 					DestCombine		=	GColorCombine(BlendSource,Disable);
 					LayerFlags		=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-					Image			=	GBitmap("../../../../Resource/Civ4/scroll_track.tga", HVGrid, 2, 3, 1, 2);
+					Image			=	GBitmap("Civ4/scroll_track.tga", HVGrid, 2, 3, 1, 2);
 					Margin			=	GRectMargin(1,6,1,6);
 				}				
 			}						
@@ -788,7 +788,7 @@ style SF_CtrlTheme_Civ4_Control_Scroll_HGripButton_Style
 				layer {					
 					DestCombine		=	GColorCombine(BlendSource,Disable);
 					LayerFlags		=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			=	GBitmap("../../../../Resource/Civ4/scroll_track.tga", HVGrid, 2, 3, 0, 0);
+					Image			=	GBitmap("Civ4/scroll_track.tga", HVGrid, 2, 3, 0, 0);
 					Margin			=	GRectMargin(6,1,6,1);
 				}
 			}						
@@ -798,7 +798,7 @@ style SF_CtrlTheme_Civ4_Control_Scroll_HGripButton_Style
 				layer {					
 					DestCombine		=	GColorCombine(BlendSource,Disable);
 					LayerFlags		=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			=	GBitmap("../../../../Resource/Civ4/scroll_track.tga", HVGrid, 2, 3, 0, 1);
+					Image			=	GBitmap("Civ4/scroll_track.tga", HVGrid, 2, 3, 0, 1);
 					Margin			=	GRectMargin(6,1,6,1);
 				}				
 			}						
@@ -807,7 +807,7 @@ style SF_CtrlTheme_Civ4_Control_Scroll_HGripButton_Style
 				layer {					
 					DestCombine		=	GColorCombine(BlendSource,Disable);
 					LayerFlags		=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-					Image			=	GBitmap("../../../../Resource/Civ4/scroll_track.tga", HVGrid, 2, 3, 0, 2);
+					Image			=	GBitmap("Civ4/scroll_track.tga", HVGrid, 2, 3, 0, 2);
 					Margin			=	GRectMargin(6,1,6,1);
 				}				
 			}						

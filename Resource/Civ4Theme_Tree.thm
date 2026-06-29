@@ -21,7 +21,7 @@ For information regarding GFC Commercial License Agreements go to:
 
 /* advc.002b: Copied from BtS/Resource/Themes/Civ4. Changed the tga
    paths based on ancestral's tutorial in order to avoid copies of all
-   the UI graphics. Prefixed each path with "../../../../Resource/". */
+   the UI graphics. Paths now resolve through the Resource root. */
 
 // ***** Tree control Bitmap Skin 
 
@@ -304,7 +304,7 @@ with GFC_Control_Tree
 			{
 				layer {
 					DestCombine				= GColorCombine(BlendSource,Disable);
-					Image					= GBitmap("../../../../Resource/Civ4/tree_icons.tga", HVGrid, 2, 2, 0, 0);
+					Image					= GBitmap("Civ4/tree_icons.tga", HVGrid, 2, 2, 0, 0);
 				}
 			}
 			.ClosedBox_Select				=	.ClosedBox_Default;
@@ -318,7 +318,7 @@ with GFC_Control_Tree
 			{
 				layer {
 					DestCombine				= GColorCombine(BlendSource,Disable);
-					Image					= GBitmap("../../../../Resource/Civ4/tree_icons.tga", HVGrid, 2, 2, 1, 0);
+					Image					= GBitmap("Civ4/tree_icons.tga", HVGrid, 2, 2, 1, 0);
 				}
 			}
 			.ClosedBox_DisableSelect		=	.ClosedBox_Disable;
@@ -336,7 +336,7 @@ with GFC_Control_Tree
 			{
 				layer {
 					DestCombine				= GColorCombine(BlendSource,Disable);
-					Image					= GBitmap("../../../../Resource/Civ4/tree_icons.tga", HVGrid, 2, 2, 0, 1);
+					Image					= GBitmap("Civ4/tree_icons.tga", HVGrid, 2, 2, 0, 1);
 				}
 			}
 			.OpenBox_Select					=	.OpenBox_Default;
@@ -350,7 +350,7 @@ with GFC_Control_Tree
 			{
 				layer {
 					DestCombine				= GColorCombine(BlendSource,Disable);
-					Image					= GBitmap("../../../../Resource/Civ4/tree_icons.tga", HVGrid, 2, 2, 1, 1);
+					Image					= GBitmap("Civ4/tree_icons.tga", HVGrid, 2, 2, 1, 1);
 				}
 			}
 			.OpenBox_DisableSelect			=	.OpenBox_Disable;

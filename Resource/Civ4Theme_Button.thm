@@ -21,7 +21,7 @@ For information regarding GFC Commercial License Agreements go to:
 
 /* advc.002b: Copied from BtS/Resource/Themes/Civ4. Changed the tga
    paths based on ancestral's tutorial in order to avoid copies of all
-   the UI graphics. Prefixed each path with "../../../../Resource/". */
+   the UI graphics. Paths now resolve through the Resource root. */
 
 // *** Main Button control namespace 
 
@@ -352,20 +352,20 @@ with GFC_Control_Button
 				layer {
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-					Image			= GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+					Image			= GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 					Margin			= GRectMargin(0,0,0,0);
 					Indent			= GRectMargin(6,3,6,3);
 				}
 				layer {
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/button.tga", HVGrid, 1, 5, 0, 0);
+					Image			= GBitmap("Civ4/button.tga", HVGrid, 1, 5, 0, 0);
 					Margin			= GRectMargin(7,8,7,8);
 				}
 				layer {
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/button.tga", HVGrid, 1, 5, 0, 1);
+					Image			= GBitmap("Civ4/button.tga", HVGrid, 1, 5, 0, 1);
 					Margin			= GRectMargin(7,8,7,8);
 				}				
 			}
@@ -378,7 +378,7 @@ with GFC_Control_Button
 				layer {
 					DestCombine		= GColorCombine(Add,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-					Image			= GBitmap("../../../../Resource/Civ4/button.tga", HVGrid, 1, 5, 0, 2);
+					Image			= GBitmap("Civ4/button.tga", HVGrid, 1, 5, 0, 2);
 					Margin			= GRectMargin(7,8,7,8);
 				}	
 			}
@@ -390,7 +390,7 @@ with GFC_Control_Button
 				layer {
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/button.tga", HVGrid, 1, 5, 0, 3);
+					Image			= GBitmap("Civ4/button.tga", HVGrid, 1, 5, 0, 3);
 					Margin			= GRectMargin(7,8,7,8);
 				}	
 
@@ -400,7 +400,7 @@ with GFC_Control_Button
 				layer {
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-					Image			= GBitmap("../../../../Resource/Civ4/button.tga", HVGrid, 1, 5, 0, 4);
+					Image			= GBitmap("Civ4/button.tga", HVGrid, 1, 5, 0, 4);
 					Margin			= GRectMargin(7,8,7,8);
 				}
 			}
@@ -415,7 +415,7 @@ with GFC_Control_Button
 					FactorCombine	= GColorCombine(Modulate,Modulate);
 					FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
-					Image			= GBitmap("../../../../Resource/Civ4/focus.tga", HVGrid, 1, 1, 0, 0);
+					Image			= GBitmap("Civ4/focus.tga", HVGrid, 1, 1, 0, 0);
 					Margin			= GRectMargin(6,6,6,6);
 					Indent			= GRectMargin(0,1,0,1);
 				}				
@@ -431,7 +431,7 @@ with GFC_Control_Button
 					FactorCombine	= GColorCombine(Modulate,Modulate);
 					FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
-					Image			= GBitmap("../../../../Resource/Civ4/focus.tga", HVGrid, 1, 1, 0, 0);
+					Image			= GBitmap("Civ4/focus.tga", HVGrid, 1, 1, 0, 0);
 					Margin			= GRectMargin(6,6,6,6);
 					Indent			= GRectMargin(0,1,0,1);
 				}
@@ -448,7 +448,7 @@ with GFC_Control_Button
 					FactorCombine	= GColorCombine(Modulate,Modulate);
 					FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
-					Image			= GBitmap("../../../../Resource/Civ4/focus.tga", HVGrid, 1, 1, 0, 0);
+					Image			= GBitmap("Civ4/focus.tga", HVGrid, 1, 1, 0, 0);
 					Margin			= GRectMargin(6,6,6,6);
 					Indent			= GRectMargin(0,1,0,1);
 				}
@@ -462,7 +462,7 @@ with GFC_Control_Button
 					FactorCombine	= GColorCombine(Modulate,Modulate);
 					FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
-					Image			= GBitmap("../../../../Resource/Civ4/focus.tga", HVGrid, 1, 1, 0, 0);
+					Image			= GBitmap("Civ4/focus.tga", HVGrid, 1, 1, 0, 0);
 					Margin			= GRectMargin(6,6,6,6);
 					Indent			= GRectMargin(0,1,0,1);
 				}
@@ -564,7 +564,7 @@ with GFC_Control_Button
 					FactorCombine	= GColorCombine(Modulate,Modulate);
 					FactorColor		= SF_CtrlTheme_Civ4_Control_Color_Focus;
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_SCALE);
-					Image			= GBitmap("../../../../Resource/Civ4/focus.tga", HVGrid, 1, 1, 0, 0);
+					Image			= GBitmap("Civ4/focus.tga", HVGrid, 1, 1, 0, 0);
 					Margin			= GRectMargin(6,6,6,6);
 					Indent			= GRectMargin(0,1,0,1);
 				}
@@ -754,7 +754,7 @@ with GFC_Control_Button
 				layer {
 					DestCombine			=	GColorCombine(BlendSource,Disable);
 					LayerFlags			=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_SCALE, GFC_BITMAPSKIN_SIDES_SCALE);
-					Image				=	GBitmap("../../../../Resource/Civ4/Blank.tga", HVGrid, 1, 1, 0, 0);
+					Image				=	GBitmap("Civ4/Blank.tga", HVGrid, 1, 1, 0, 0);
 					Margin				=	GRectMargin(0,0,0,0);
 				}						
 			}							
@@ -817,20 +817,20 @@ with GFC_Control_Button
 				layer {
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_TILE, GFC_BITMAPSKIN_SIDES_NOTVISIBLE);
-					Image			= GBitmap("../../../../Resource/Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
+					Image			= GBitmap("Civ4/bg.tga", HVGrid, 1, 1, 0, 0);
 					Margin			= GRectMargin(0,0,0,0);
 					Indent			= GRectMargin(6,3,6,3);
 				}
 				layer {
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_EMPTY, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/button.tga", HVGrid, 1, 5, 0, 0);
+					Image			= GBitmap("Civ4/button.tga", HVGrid, 1, 5, 0, 0);
 					Margin			= GRectMargin(7,8,7,8);
 				}
 				layer {
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/button.tga", HVGrid, 1, 5, 0, 1);
+					Image			= GBitmap("Civ4/button.tga", HVGrid, 1, 5, 0, 1);
 					Margin			= GRectMargin(7,8,7,8);
 				}
 			}
@@ -842,7 +842,7 @@ with GFC_Control_Button
 				layer {
 					DestCombine		= GColorCombine(BlendSource,Disable);
 					LayerFlags		= GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_CENTER_BILINEAR, GFC_BITMAPSKIN_SIDES_BILINEAR);
-					Image			= GBitmap("../../../../Resource/Civ4/button.tga", HVGrid, 1, 5, 0, 3);
+					Image			= GBitmap("Civ4/button.tga", HVGrid, 1, 5, 0, 3);
 					Margin			= GRectMargin(7,8,7,8);
 				}	
 			}
@@ -936,48 +936,48 @@ with GFC_Control_Button
 			{
 				layer {
 					DestCombine			=	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 0);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 0);
 				}						
 			}							
 			.Press					
 			{							
 				layer { Inherit = .Default; }
 				layer {	
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 1);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 1);
 				}						
 			}							
 			.Rollover					
 			{							
 				layer { Inherit = .Default; }
 				layer {	
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 2);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 2);
 				}						
 			}							
 			.Disable					
 			{							
 				layer { Inherit = .Default; }
 				layer {						
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 3);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 3);
 				}						
 			}							
 			.Focus
 			{
 				layer {
 					DestCombine			=	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 0);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 0);
 				}
 				layer {
 					DestCombine			= 	GColorCombine(BlendSource,Disable);
 					FactorCombine		= 	GColorCombine(Modulate,Modulate);
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_Focus;
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 6);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 6);
 				}						
 			}							
 			.FocusPress					
 			{							
 				layer { Inherit = .Focus; }
 				layer {						
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 1);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 1);
 				}									
 				layer {}
 			}							
@@ -985,7 +985,7 @@ with GFC_Control_Button
 			{							
 				layer { Inherit = .Focus; }
 				layer {						
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 2);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 2);
 				}									
 				layer {}
 			}							
@@ -997,27 +997,27 @@ with GFC_Control_Button
 					DestCombine			= 	GColorCombine(BlendSource,Disable);
 					FactorCombine		= 	GColorCombine(Modulate,Modulate);
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_Focus;
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 6);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 6);
 				}	
 			}
 			.Toggle						
 			{							
 				layer {
 					DestCombine			=	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 0);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 0);
 				}									
 				layer {
 					DestCombine			= 	GColorCombine(BlendSource,Disable);
 					FactorCombine		= 	GColorCombine(Modulate,Modulate);
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_CheckRadio;
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 4);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 4);
 				}	
 			}							
 			.ToggleRollover				
 			{							
 				layer { Inherit = .Toggle; }
 				layer {
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 2);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 2);
 				}								
 				layer {
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_SelectText;
@@ -1027,7 +1027,7 @@ with GFC_Control_Button
 			{							
 				layer { Inherit = .Toggle; }
 				layer {
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 1);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 1);
 				}								
 				layer {
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_SelectText;
@@ -1037,30 +1037,30 @@ with GFC_Control_Button
 			{							
 				layer {
 					DestCombine			=	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 3);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 3);
 				}								
 				layer {
 					DestCombine			= 	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 5);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 5);
 				}	
 			}							
 			.ToggleFocus						
 			{							
 				layer {
 					DestCombine			=	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 0);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 0);
 				}	
 				layer {
 					DestCombine			= 	GColorCombine(BlendSource,Disable);
 					FactorCombine		= 	GColorCombine(Modulate,Modulate);
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_CheckRadio;
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 4);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 4);
 				}	
 				layer {
 					DestCombine			= 	GColorCombine(BlendSource,Disable);
 					FactorCombine		= 	GColorCombine(Modulate,Modulate);
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_Focus;
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 6);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 6);
 				}	
 			}							
 			.ToggleFocusRollover				
@@ -1068,7 +1068,7 @@ with GFC_Control_Button
 				layer { Inherit = .ToggleFocus; }
 				layer {
 					DestCombine			=	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 2);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 2);
 				}	
 				layer {
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_SelectText;
@@ -1080,7 +1080,7 @@ with GFC_Control_Button
 				layer { Inherit = .ToggleFocus; }
 				layer {
 					DestCombine			=	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 1);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 1);
 				}	
 				layer {
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_SelectText;
@@ -1096,7 +1096,7 @@ with GFC_Control_Button
 					DestCombine			= 	GColorCombine(BlendSource,Disable);
 					FactorCombine		= 	GColorCombine(Modulate,Modulate);
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_Focus;
-					Center				=	GBitmap("../../../../Resource/Civ4/Check.tga", HVGrid, 1, 7, 0, 6);
+					Center				=	GBitmap("Civ4/Check.tga", HVGrid, 1, 7, 0, 6);
 				}			
 			}	
 		}								
@@ -1154,48 +1154,48 @@ with GFC_Control_Button
 			{
 				layer {
 					DestCombine			=	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 0);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 0);
 				}						
 			}							
 			.Press					
 			{							
 				layer { Inherit = .Default; }
 				layer {	
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 1);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 1);
 				}						
 			}							
 			.Rollover					
 			{							
 				layer { Inherit = .Default; }
 				layer {	
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 2);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 2);
 				}						
 			}							
 			.Disable					
 			{							
 				layer { Inherit = .Default; }
 				layer {						
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 3);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 3);
 				}						
 			}							
 			.Focus
 			{
 				layer {
 					DestCombine			=	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 0);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 0);
 				}
 				layer {
 					DestCombine			= 	GColorCombine(BlendSource,Disable);
 					FactorCombine		= 	GColorCombine(Modulate,Modulate);
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_Focus;
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 6);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 6);
 				}						
 			}							
 			.FocusPress					
 			{							
 				layer { Inherit = .Focus; }
 				layer {						
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 1);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 1);
 				}									
 				layer {}
 			}							
@@ -1203,7 +1203,7 @@ with GFC_Control_Button
 			{							
 				layer { Inherit = .Focus; }
 				layer {						
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 2);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 2);
 				}									
 				layer {}
 			}							
@@ -1215,27 +1215,27 @@ with GFC_Control_Button
 					DestCombine			= 	GColorCombine(BlendSource,Disable);
 					FactorCombine		= 	GColorCombine(Modulate,Modulate);
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_Focus;
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 6);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 6);
 				}	
 			}
 			.Toggle						
 			{							
 				layer {
 					DestCombine			=	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 0);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 0);
 				}									
 				layer {
 					DestCombine			= 	GColorCombine(BlendSource,Disable);
 					FactorCombine		= 	GColorCombine(Modulate,Modulate);
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_CheckRadio;
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 4);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 4);
 				}	
 			}							
 			.ToggleRollover				
 			{							
 				layer { Inherit = .Toggle; }
 				layer {
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 2);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 2);
 				}								
 				layer {
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_SelectText;
@@ -1245,7 +1245,7 @@ with GFC_Control_Button
 			{							
 				layer { Inherit = .Toggle; }
 				layer {
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 1);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 1);
 				}								
 				layer {
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_SelectText;
@@ -1255,30 +1255,30 @@ with GFC_Control_Button
 			{							
 				layer {
 					DestCombine			=	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 3);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 3);
 				}								
 				layer {
 					DestCombine			= 	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 5);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 5);
 				}	
 			}							
 			.ToggleFocus						
 			{							
 				layer {
 					DestCombine			=	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 0);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 0);
 				}	
 				layer {
 					DestCombine			= 	GColorCombine(BlendSource,Disable);
 					FactorCombine		= 	GColorCombine(Modulate,Modulate);
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_CheckRadio;
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 4);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 4);
 				}	
 				layer {
 					DestCombine			= 	GColorCombine(BlendSource,Disable);
 					FactorCombine		= 	GColorCombine(Modulate,Modulate);
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_Focus;
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 6);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 6);
 				}	
 			}							
 			.ToggleFocusRollover				
@@ -1286,7 +1286,7 @@ with GFC_Control_Button
 				layer { Inherit = .ToggleFocus; }
 				layer {
 					DestCombine			=	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 2);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 2);
 				}	
 				layer {
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_SelectText;
@@ -1298,7 +1298,7 @@ with GFC_Control_Button
 				layer { Inherit = .ToggleFocus; }
 				layer {
 					DestCombine			=	GColorCombine(BlendSource,Disable);
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 1);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 1);
 				}	
 				layer {
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_SelectText;
@@ -1314,7 +1314,7 @@ with GFC_Control_Button
 					DestCombine			= 	GColorCombine(BlendSource,Disable);
 					FactorCombine		= 	GColorCombine(Modulate,Modulate);
 					FactorColor			= 	SF_CtrlTheme_Civ4_Control_Color_Focus;
-					Center				=	GBitmap("../../../../Resource/Civ4/Radio.tga", HVGrid, 1, 7, 0, 6);
+					Center				=	GBitmap("Civ4/Radio.tga", HVGrid, 1, 7, 0, 6);
 				}			
 			}	
 		}									

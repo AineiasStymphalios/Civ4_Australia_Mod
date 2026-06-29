@@ -21,7 +21,7 @@ For information regarding GFC Commercial License Agreements go to:
 
 /* advc.002b: Copied from BtS/Resource/Themes/Civ4. Changed the tga
    paths based on ancestral's tutorial in order to avoid copies of all
-   the UI graphics. Prefixed each path with "../../../../Resource/". */
+   the UI graphics. Paths now resolve through the Resource root. */
 
 // *** Main SizeGrip control namespace 
 
@@ -113,7 +113,7 @@ with GFC_Control_SizeGrip
 				/*layer 
 				{						
 					LayerFlags		=	GFlags(GCtrlBitmapSkin, GFC_BITMAPSKIN_NOTVISIBLE, GFC_BITMAPSKIN_COLORKEY);
-					Image			=	GBitmap("../../../../Resource/Civ4/SizeGrip.tga", Vertical, 2, 1);
+					Image			=	GBitmap("Civ4/SizeGrip.tga", Vertical, 2, 1);
 					Margin			=	GRectMargin(0,0,0,0);
 					ColorKey		=	GColor(0,0,0,0);
 					ColorKeyMask	=	GColor(0,0,0,255);
@@ -124,7 +124,7 @@ with GFC_Control_SizeGrip
 					DestCombine		=	GColorCombine(BlendSource,Disable);
 					FactorCombine	=	GColorCombine(Source,Modulate);
 					FactorColor		=	GColor(  0,  0,  0, 128); 
-					Image			=	GBitmap("../../../../Resource/Civ4/SizeGrip.tga", Vertical, 2, 0);
+					Image			=	GBitmap("Civ4/SizeGrip.tga", Vertical, 2, 0);
 					Margin			=	GRectMargin(0,0,0,0);
 					}*/
 			}

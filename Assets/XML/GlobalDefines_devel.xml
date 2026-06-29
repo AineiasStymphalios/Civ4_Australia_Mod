@@ -27,11 +27,11 @@
 		 Recommended: -10/-50; use sth. like -1000/-1000 to log details always. -->
     <Define>
         <DefineName>UWAI_REPORT_THRESH</DefineName>
-        <iDefineIntVal>-10</iDefineIntVal>
+        <iDefineIntVal>-1000</iDefineIntVal>
     </Define>
     <Define>
         <DefineName>UWAI_REPORT_THRESH_HUMAN</DefineName>
-        <iDefineIntVal>-50</iDefineIntVal>
+        <iDefineIntVal>-1000</iDefineIntVal>
     </Define>
 
 	<!-- [advc.104v]
